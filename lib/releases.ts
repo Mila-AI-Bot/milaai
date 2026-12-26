@@ -26,6 +26,32 @@ export type Release = {
 // Newest first. Preserve published entries when adding the next release.
 export const RELEASES: readonly Release[] = [
   {
+    version: "0.6.64",
+    date: "2026-12-26",
+    title: "A mila lembra melhor da sua loja",
+    summary: "O que você pede para a mila guardar continua valendo nas próximas conversas, e o que você pede para esquecer sai na hora.",
+    changes: [
+      {
+        type: "fix",
+        plan: "all",
+        title: "O que ela guardou não se perde",
+        description: "Preferências e detalhes da loja que a mila tinha guardado podiam deixar de aparecer depois de uma atualização. Agora ela volta a lembrar deles.",
+      },
+      {
+        type: "fix",
+        plan: "all",
+        title: "Esquecer vale na mesma conversa",
+        description: "Quando você pede para a mila esquecer algo, ela para de usar aquilo já na sua próxima mensagem.",
+      },
+      {
+        type: "improvement",
+        plan: "all",
+        title: "Lembra de mais coisas",
+        description: "A mila leva para cada conversa até 100 detalhes da sua loja, começando pelos mais recentes. Antes eram 30, e os novos podiam ficar de fora.",
+      },
+    ],
+  },
+  {
     version: "0.6.63",
     date: "2026-12-24",
     title: "A conexão com a Olist se renova sozinha",
