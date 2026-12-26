@@ -26,6 +26,20 @@ export type Release = {
 // Newest first. Preserve published entries when adding the next release.
 export const RELEASES: readonly Release[] = [
   {
+    version: "0.6.65",
+    date: "2026-12-26",
+    title: "A análise do que funciona no seu ramo ficou mais certeira",
+    summary: "Quando você pergunta o que está em alta, a mila olha mais posts de cada perfil e separa o que rendeu de verdade.",
+    changes: [
+      {
+        type: "improvement",
+        plan: "pro",
+        title: "Mais posts e as visualizações dos vídeos",
+        description: "A mila lê até 30 posts recentes de cada perfil, antes eram 12, e compara também as visualizações dos vídeos. Post que acabou de sair não atrapalha a conta, e vídeo com sinal de anúncio pago não aparece como destaque pelas visualizações.",
+      },
+    ],
+  },
+  {
     version: "0.6.64",
     date: "2026-12-26",
     title: "A mila lembra melhor da sua loja",
